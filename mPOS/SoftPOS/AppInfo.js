@@ -7,10 +7,10 @@ const App = {
                     supSystem: 'Android',
                     env: 'UAT',
                     appVersion: 'version 3.0.0(62)',
-                    checkValue: '2026/12/07',
+                    checkValue: '2026/12/15',
                     ticketNumber: 'M2025140_R114240',
                     changeLog: 'MPoC<br>',
-                    download: 'https://drive.google.com/file/d/1IVjl66fkaZtJkQDEN6W5-uRaKvRM8U04/view?usp=sharing',
+                    download: 'https://drive.google.com/file/d/1fn6KznzbmCRqQtnMc8WkjACDXES2Vnwb/view?usp=sharing',
                 },
                 {
                     supSystem: 'Android',
