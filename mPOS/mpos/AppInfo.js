@@ -42,10 +42,10 @@ const App = {
                 {
                     supSystem: 'iOS',
                     env: 'SIT',
-                    appVersion: 'version 2.7.0',
-                    checkValue: '2024/01/18',
-                    ticketNumber: 'oc',
-                    changeLog: '- 優化<br>',
+                    appVersion: 'version 2.7.8',
+                    checkValue: '2026/12/22',
+                    ticketNumber: 'M2026133 - R115238',
+                    changeLog: 'APP修改JB邏輯<br>',
                     download: 'itms-services://?action=download-manifest&url=https://dxcncccteam.github.io/mPOS/mpos/manifest-sit.plist',
                 },
                 {
