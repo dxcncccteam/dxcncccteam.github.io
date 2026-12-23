@@ -22,6 +22,15 @@ const App = {
                     download: 'itms-services://?action=download-manifest&url=https://dxcncccteam.github.io/mPOS/QR/manifest-uat_1.plist',
                 },
                 {
+                    supSystem: 'iOS',
+                    env: 'UAT(prod FCM)',
+                    appVersion: 'version 1.4.1',
+                    checkValue: '20261223',
+                    ticketNumber: 'M2026041 - R115080',
+                    changeLog: 'mPOS 修改推播套件<br>',
+                    download: 'itms-services://?action=download-manifest&url=https://dxcncccteam.github.io/mPOS/QR/manifest-uat-prodfcm.plist',
+                },
+                {
                     supSystem: 'Android',
                     env: 'UAT',
                     appVersion: 'version 1.4.6',
