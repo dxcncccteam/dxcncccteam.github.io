@@ -24,7 +24,7 @@ const App = {
                 {
                     supSystem: 'iOS',
                     env: 'UAT(prod FCM)',
-                    appVersion: 'version 2.7.8',
+                    appVersion: 'version 2.7.10',
                     checkValue: '20261223',
                     ticketNumber: 'M2026041 - R115080',
                     changeLog: 'mPOS 修改推播套件<br>',
