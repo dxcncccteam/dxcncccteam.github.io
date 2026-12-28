@@ -23,6 +23,15 @@ const App = {
                 },
                 {
                     supSystem: 'Android',
+                    env: 'UAT(實驗室)',
+                    appVersion: 'version 3.0.0(62)',
+                    checkValue: '2026/12/28',
+                    ticketNumber: 'M2025140_R114240',
+                    changeLog: '實驗室用（UAT 使用 prod SDK）<br>',
+                    download: 'https://drive.google.com/file/d/1RPiftBScwFbC3GAoH8s3C7WVtJY1G4WL/view?usp=sharing',
+                },
+                {
+                    supSystem: 'Android',
                     env: 'SIT',
                     appVersion: 'version 3.0.0(62)',
                     checkValue: '2026/11/13',
