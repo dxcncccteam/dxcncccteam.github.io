@@ -60,29 +60,20 @@ const App = {
                 {
                     supSystem: 'Android',
                     env: 'SIT',
+                    appVersion: 'version 2.8.4',
+                    checkValue: '2026/12/28(136)',
+                    ticketNumber: 'SIT (70dc30f)',
+                    changeLog: 'sonatype 弱點處理進度<br>',
+                    download: 'https://drive.google.com/file/d/1XKtfVRq9YZgMca80VFYZZD_3l3Ofh4F_/view?usp=sharing',
+                },
+                {
+                    supSystem: 'Android',
+                    env: 'SIT',
                     appVersion: 'version 2.8.3',
                     checkValue: '2026/11/04(136)',
                     ticketNumber: 'INT115174',
                     changeLog: 'TWCA憑證緊急更換<br>',
                     download: 'https://drive.google.com/file/d/1LCPfkV6GVaAh2XWDWjVVhmh047tDPAg_/view?usp=sharing',
-                },
-                {
-                    supSystem: 'Android',
-                    env: 'SIT',
-                    appVersion: 'version 2.8.2',
-                    checkValue: '2026/08/21(135)',
-                    ticketNumber: 'M2026045 - R115083',
-                    changeLog: 'API 36<br>',
-                    download: 'https://drive.google.com/file/d/1q61ZwSAYq2K-yd1zQfxV-FA_0b40r337/view?usp=sharing',
-                },
-                {
-                    supSystem: 'Android',
-                    env: 'SIT',
-                    appVersion: 'version 2.8.2',
-                    checkValue: '2026/09/11(135)',
-                    ticketNumber: 'M2026045 - R115083',
-                    changeLog: 'API 36<br> 新received key<br>',
-                    download: 'https://drive.google.com/file/d/1N_mkKjfKLh4BV0VZwgQuarwOvjjc7bJt/view?usp=sharing',
                 },
                 
             ]
