@@ -28,7 +28,7 @@ const App = {
                     checkValue: '2026/12/28',
                     ticketNumber: 'M2025140_R114240',
                     changeLog: '實驗室用（UAT 使用 prod SDK）<br>',
-                    download: 'https://drive.google.com/file/d/1RPiftBScwFbC3GAoH8s3C7WVtJY1G4WL/view?usp=sharing',
+                    download: 'https://drive.google.com/file/d/18NDYsk2CbsmgGqb9q6RKLUM4EoNx4vwA/view?usp=sharing',
                 },
                 {
                     supSystem: 'Android',
