@@ -6,6 +6,14 @@ const App =  {
                     {
                         supSystem: 'Android',
                         env: '',
+                        appVersion: 'version 2.1.0',
+                        ticketNumber: '',
+                        changeLog: '新增返回按鈕、顯示 Cross App 回傳欄位',
+                        download: 'https://drive.google.com/file/d/1ZmqXjA56DiV4sFN1AYCa7WQoUPK-yjHo/view?usp=sharing',
+                    },
+                    {
+                        supSystem: 'Android',
+                        env: '',
                         appVersion: 'version 1.2',
                         ticketNumber: '',
                         changeLog: '支援MPoC',
