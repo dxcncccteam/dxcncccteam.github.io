@@ -6,6 +6,15 @@ const App = {
                 {
                     supSystem: 'Android',
                     env: 'UAT',
+                    appVersion: 'version 3.0.1(63)',
+                    checkValue: '2026/12/30',
+                    ticketNumber: 'INT115254',
+                    changeLog: '調整CrossApp回傳時間欄位<br>',
+                    download: 'https://drive.google.com/file/d/19jxlFT-Eu35wn9W_xyJeN5pcAQ5FT_Di/view?usp=sharing',
+                },
+                {
+                    supSystem: 'Android',
+                    env: 'UAT',
                     appVersion: 'version 3.0.0(62)',
                     checkValue: '2026/12/07',
                     ticketNumber: 'M2025140_R114240',
